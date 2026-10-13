@@ -34,7 +34,7 @@ Applications may evolve over time as features are improved, issues are addressed
 
 Development status, release information, and availability should be verified through official Treved sources.
 
-For announcements and development updates, visit the [[Developer Blog](https://blog.treved.dev/)](https://blog.treved.dev/).
+For announcements and development updates, visit the [Developer Blog](https://blog.treved.dev/).
 
 ## Related Wiki Pages
 
