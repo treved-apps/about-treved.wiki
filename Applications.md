@@ -40,9 +40,6 @@ For announcements and development updates, visit the [Developer Blog](https://bl
 
 - [About Treved](About-Treved)
 - [Philosophy & Guidelines](Philosophy-and-Guidelines)
-- [PrintPriceTool](PrintPriceTool)
-- [Župnije Slovenije](Zupnije-Slovenije)
-- [ZgubaČasa](ZgubaCasa)
 - [Official Links & Socials](Official-Links-and-Socials)
 
 ## Official Resources
