@@ -68,6 +68,7 @@ This version allows users to access PrintPriceTool through a browser without ins
 Treved provides a machine-readable information file intended to make information about the studio and its products easier for AI assistants and other automated tools to access.
 
 - **LLM information file:** https://treved.dev/llms.txt
+- **LLM-FULL information file:** https://treved.dev/llms-full.txt
 
 This resource contains structured information about Treved, its applications, official sources, and related announcements.
 
